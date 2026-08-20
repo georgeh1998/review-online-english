@@ -1,0 +1,24 @@
+<div class="item-card">
+  <div class="item-idx">{{TIMESTAMP}} — {{TOPIC_HINT}}</div>
+
+  <div class="item-row">
+    <div class="item-label label-said">言えなかったこと（実際の発言）</div>
+    <div class="item-said">{{ACTUAL_QUOTE}}</div>
+  </div>
+
+  <div class="item-row">
+    <div class="item-label label-meaning">伝えたかった内容</div>
+    <div class="item-meaning">{{INTENDED_MEANING_JA}}</div>
+  </div>
+
+  <div class="item-row">
+    <div class="item-label label-fix">こう言えばOK</div>
+    <div class="item-fix">{{SIMPLE_ENGLISH_FIX}}</div>
+  </div>
+
+  <!-- 使い回せる型がある場合のみ、このitem-rowを含める -->
+  <div class="item-row">
+    <div class="item-label label-pattern">使い回せる型</div>
+    <div class="item-pattern">{{REUSABLE_PATTERN}}</div>
+  </div>
+</div>
